@@ -9,4 +9,5 @@
 - Pipeline iterate: run git/bk probes (`git fetch`, `git log origin/main..`, `git diff --shortstat origin/main...HEAD`, `bk.ps1 peek`) in one batched PowerShell call instead of many sequential ones. Compressed diff output is retrievable by hash, so avoid re-running `git show`/`git diff` variants to see the rest. Use one `git diff origin/main...HEAD -- <paths>` with no `Select-Object` truncation when the full diff is needed.
 - Before running `integrate.ps1`, confirm the working tree is clean (`git status --short`); untracked build dirs (`build-msvc-*`, `out-*`) block it, so make sure they are in `.git/info/exclude` first.
 
-<!-- headroom:learn:end -->
+<!-- headroom:learn:end -->
+
